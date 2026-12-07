@@ -13,11 +13,11 @@
     "@babel/core": "^7.21.3",
     "@babel/plugin-transform-runtime": "^7.21.0",
     "@babel/preset-env": "^7.15.6",
-    "azure-pipelines-task-lib": "^4.3.1",
+    "azure-pipelines-task-lib": "^5.283.3",
     "request": "^2.88.2"
   },
   "devDependencies": {
-    "@babel/cli": "^7.21.0",
+    "@babel/cli": "^8.1.5",
     "@types/node": "^18.15.10",
     "@types/q": "^1.5.5"
   }
